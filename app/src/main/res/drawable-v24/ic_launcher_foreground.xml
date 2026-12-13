@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Outer watch bezel ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,29 A25,25 0 1,0 54,79 A25,25 0 1,0 54,29 Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.6" />
+
+    <!-- Subtle inner dial ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,32.5 A21.5,21.5 0 1,0 54,75.5 A21.5,21.5 0 1,0 54,32.5 Z"
+        android:strokeColor="#28FFFFFF"
+        android:strokeWidth="0.8" />
+
+    <!-- Major hour ticks (12, 3, 6, 9) -->
+    <path
+        android:pathData="M54,32 L54,35 M76,54 L73,54 M54,76 L54,73 M32,54 L35,54"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.2" />
+
+    <!-- Minor hour ticks (1, 2, 4, 5, 7, 8, 10, 11) -->
+    <path
+        android:pathData="M64.25,36.25 L65.25,34.51 M71.75,43.75 L73.49,42.75 M71.75,64.25 L73.49,65.25 M64.25,71.75 L65.25,73.49 M43.75,71.75 L42.75,73.49 M36.25,64.25 L34.51,65.25 M36.25,43.75 L34.51,42.75 M43.75,36.25 L42.75,34.51"
+        android:strokeColor="#B8FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="1.4" />
+
+    <!-- Hour hand (~10 o'clock) -->
+    <path
+        android:pathData="M54,54 L43.2,47.75"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="3.0" />
+
+    <!-- Minute hand (~2 o'clock) -->
+    <path
+        android:pathData="M54,54 L69.16,45.25"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.2" />
+
+    <!-- Second hand (~5 o'clock with counterweight) -->
+    <path
+        android:pathData="M51.5,49.67 L62.5,68.72"
+        android:strokeColor="#CCCCCC"
+        android:strokeLineCap="round"
+        android:strokeWidth="1.1" />
+
+    <!-- Center pivot -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,51.4 A2.6,2.6 0 1,0 54,56.6 A2.6,2.6 0 1,0 54,51.4 Z" />
+
+    <!-- Center pin -->
+    <path
+        android:fillColor="#0A0A0A"
+        android:pathData="M54,53.1 A0.9,0.9 0 1,0 54,54.9 A0.9,0.9 0 1,0 54,53.1 Z" />
+</vector>
